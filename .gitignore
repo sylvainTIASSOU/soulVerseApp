@@ -47,3 +47,9 @@ app.*.map.json
 .env.*.local
 .env.local
 soulverse-app-c69392a6c184.json
+# Google Cloud Service Account Credentials
+*.json
+!**/test*.json
+!**/example*.json
+!**/*template*.json
+!**/*-template.json
