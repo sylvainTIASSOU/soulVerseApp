@@ -1,0 +1,123 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    // ========== DEVELOPMENT ==========
+    {
+      "name": "🟢 Dev Debug",
+      "request": "launch",
+      "type": "dart",
+      "flutterMode": "debug",
+      "args": ["--flavor", "development", "--dart-define=ENV=development"],
+      "program": "lib/main.dart",
+      "toolArgs": ["--verbose"]
+    },
+    {
+      "name": "📊 Dev Profile",
+      "request": "launch",
+      "type": "dart",
+      "flutterMode": "profile",
+      "args": ["--flavor", "development", "--dart-define=ENV=development"],
+      "program": "lib/main.dart"
+    },
+    {
+      "name": "🚀 Dev Release",
+      "request": "launch",
+      "type": "dart",
+      "flutterMode": "release",
+      "args": ["--flavor", "development", "--dart-define=ENV=development"],
+      "program": "lib/main.dart"
+    },
+
+    // ========== STAGING ==========
+    {
+      "name": "🟡 Staging Debug",
+      "request": "launch",
+      "type": "dart",
+      "flutterMode": "debug",
+      "args": ["--flavor", "staging", "--dart-define=ENV=staging"],
+      "program": "lib/main.dart",
+      "toolArgs": ["--verbose"]
+    },
+    {
+      "name": "📊 Staging Profile",
+      "request": "launch",
+      "type": "dart",
+      "flutterMode": "profile",
+      "args": ["--flavor", "staging", "--dart-define=ENV=staging"],
+      "program": "lib/main.dart"
+    },
+    {
+      "name": "🚀 Staging Release",
+      "request": "launch",
+      "type": "dart",
+      "flutterMode": "release",
+      "args": ["--flavor", "staging", "--dart-define=ENV=staging"],
+      "program": "lib/main.dart"
+    },
+
+    // ========== PRODUCTION ==========
+    {
+      "name": "🔴 Prod Debug",
+      "request": "launch",
+      "type": "dart",
+      "flutterMode": "debug",
+      "args": ["--flavor", "production", "--dart-define=ENV=production"],
+      "program": "lib/main.dart"
+    },
+    {
+      "name": "📊 Prod Profile",
+      "request": "launch",
+      "type": "dart",
+      "flutterMode": "profile",
+      "args": ["--flavor", "production", "--dart-define=ENV=production"],
+      "program": "lib/main.dart"
+    },
+    {
+      "name": "🚀 Prod Release",
+      "request": "launch",
+      "type": "dart",
+      "flutterMode": "release",
+      "args": ["--flavor", "production", "--dart-define=ENV=production"],
+      "program": "lib/main.dart"
+    },
+
+    // ========== WEB ==========
+    {
+      "name": "🌐 Web Dev Debug",
+      "request": "launch",
+      "type": "dart",
+      "flutterMode": "debug",
+      "args": ["-d", "chrome", "--dart-define=ENV=development"],
+      "program": "lib/main.dart"
+    },
+    {
+      "name": "🌐 Web Dev Profile",
+      "request": "launch",
+      "type": "dart",
+      "flutterMode": "profile",
+      "args": ["-d", "chrome", "--dart-define=ENV=development"],
+      "program": "lib/main.dart"
+    },
+
+    // ========== TESTS ==========
+    {
+      "name": "🧪 Run All Tests",
+      "request": "launch",
+      "type": "dart",
+      "program": "test/",
+      "args": ["--coverage"]
+    },
+    {
+      "name": "🧪 Run Current Test File",
+      "request": "launch",
+      "type": "dart",
+      "program": "${file}"
+    }
+  ],
+  "compounds": [
+    {
+      "name": "🔄 Dev + Tests",
+      "configurations": ["🟢 Dev Debug", "🧪 Run All Tests"]
+    }
+  ]
+}

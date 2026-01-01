@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "968929524630",
+    "project_id": "soulverse-app",
+    "storage_bucket": "soulverse-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:968929524630:android:b766f1bcba7cedd7d17bb7",
+        "android_client_info": {
+          "package_name": "com.soulverse.co"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBPR0kMw35jRsBZluaBm9O21SqgPKfTuUI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:968929524630:android:62c48510b1397f81d17bb7",
+        "android_client_info": {
+          "package_name": "com.soulverse.co.dev"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBPR0kMw35jRsBZluaBm9O21SqgPKfTuUI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,41 @@
+flavors:
+  development:
+    app:
+      name: "[DEV] SoulVerse"
+      icon: assets/logos/launchDev.png
+
+    android:
+      applicationId: "com.soulverse.co.dev"
+      adaptiveIcon:
+        foreground: assets/logos/launchDev.png
+        background: assets/logos/launchDev.png
+    ios:
+      bundleId: "com.soulverse.co.dev"
+
+  staging:
+    app:
+      name: "[STG] SoulVerse"
+      icon: assets/logos/launchStg.png
+
+    android:
+      applicationId: "com.soulverse.co.staging"
+      adaptiveIcon:
+        foreground: assets/logos/launchStg.png
+        background: assets/logos/launchStg.png
+    ios:
+      bundleId: "com.soulverse.co.staging"
+
+  production:
+    app:
+      name: "SoulVerse"
+      icon: assets/logos/launch.png
+
+    android:
+      applicationId: "com.soulverse.co"
+      adaptiveIcon:
+        foreground: assets/logos/launch.png
+        background: assets/logos/launch.png
+    ios:
+      bundleId: "com.soulverse.co"
+
+ide: vscode

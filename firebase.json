@@ -1,0 +1,1 @@
+{"flutter":{"platforms":{"android":{"default":{"projectId":"soulverse-app","appId":"1:968929524630:android:b766f1bcba7cedd7d17bb7","fileOutput":"android/app/google-services.json"}},"dart":{"lib/firebase_options.dart":{"projectId":"soulverse-app","configurations":{"android":"1:968929524630:android:b766f1bcba7cedd7d17bb7","ios":"1:968929524630:ios:997af1f82257433bd17bb7"}}}}}}

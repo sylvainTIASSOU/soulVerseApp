@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "soulverse-app",
+  "private_key_id": "c69392a6c184f71b3fe111bcab48ac0fc16f683a",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQDeFwwBNB0SQkWV\nSUhzoTinab2OvLcaWWl4X0kkxzkBMfvYEH5aIgibvuHv4ii9zQSJnDCTHvkXVK2s\nE4F2vzDAZ2uEM6YPfGcJv2wYMe9wF9YZS8AoU3h9qPDGPAIeqUQRXU6M2SoGsmxj\nPgDm5z3gUsjM+vAWbRFIvOtlUTYWvtkDB8fyw02qMmvidlIav4el1Lq9IjAFgzB2\noKmf9kJqhd5g+c0ZmOAU/tf47xFkTaAd8OE+/UHgh3qdWkMNzTb2lbopdjUCwBwc\nfemgs76Lz2R6/6EiZaNJ0FdcqXG1LKQP+eKx7OJ9q8+YdfvFZv8TrNpaS4pFzzpo\nypd5LKhfAgMBAAECggEAA74usRyAOu0MACqWgoBelI+3Jp8ulM6Z9PHiKTEEWG1P\nucH5Zyp4q6tJYoIUvrIkV+9ecDRO7WI7dRF1Fpu9RhjYGofGTi+CCwuDVlsNFn4I\nWS/KIsPZXYDJ4gVj4cFniMViTARi7W73XarPWBTgmZW7lZzLDA21g1zPuMroFvUD\nZrmjEgkIihnUgJLqoPkWxn9WzKTN9gMQTW8KIXmNbZwlg5aK+MNnu7rYVfj9G/4l\nZImv50Db3tAFOrORmddu8eDcksYK7EiQPbWHGW2Yk7QkVV/pi0NseO+LgIjca5SZ\nF8Li8J0d0RyicpePCWBfb7R1B8pJMxtyP59OkuvZHQKBgQD5Ua2AKOJyBFGGc2JE\neMMIxet7kMs39D+2yr2Z/Fizi+jwlWxlJSvug3IpKlEKu54Bsnjui808JW/r45Bk\n+vFKRuZLRvtW7yAy3GIQ9dNOWlsi207/yMBWifpfMxyZS8kT9+a6gnPFN1xi/Bbt\nkHOEVNOSkORVTrdOLHlcYonXDQKBgQDkCpQoHF4eBYSCI4mErUsC2lJn2rq5wuqh\nibx0da5Ex01ItsuCToAQ8XzoGUpzXhweNA4J5EOUPDfhiQu9EOGJaZ3x7Ka+eqdS\nh+Xi4EGrHIsT9Z9/WpSOm3FGmeD924kv0ovAWS4mYIM2jcSLf5reC3n29FMpDah4\ncjFufZBiGwKBgDkxbXWq61dweis3qOFAOq12ibCM5LFvTHZoR9pdMxPtEoCuJnGF\nd3B9ouCinnix1WtaP7epRml3xRb92w/vKQ76+LVoERw+OsqwF6cAXXrp62IxoQu4\nR7cSa+cO2I6p/fSgt8MtTdV9/6mNXs0ciANhWi+TIW4YYqCCP0zcJfa5AoGABWhC\nzxitGqUi2TsifaTmTHEE1zWWi+UVTzNG5rQLp9HaAUlkVfiqjLxNK+u9mjK3E/hE\nBPQGrjMnWA+52YfW8T0x45Sq94VNBmX2i4SpyfbpTVXbrFdngmIpM3VeomZcQGgL\nrEnxEDPlqJt/95bVA0LeZ36voh+SyRhcF7SegdUCgYEA6fd7ZNlDgffAYhQyrL3Y\n6MHtwBz/O1EzOzIM3D8qu7wmMafRB/Y9e3Fd5gbHYeXKSSC+YHReMqx8E7bWXWny\ngSawZgsGKzBVTGFaZeIUm02t/wpcs/v1ocKnuBZh4IarWTT1VR9U3oxZmQpekoJC\nzh88HzfdRJHURga+AvaFFBU=\n-----END PRIVATE KEY-----\n",
+  "client_email": "firebase-adminsdk-fbsvc@soulverse-app.iam.gserviceaccount.com",
+  "client_id": "101657751705146246761",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/firebase-adminsdk-fbsvc%40soulverse-app.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
